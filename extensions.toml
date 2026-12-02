@@ -3259,6 +3259,10 @@ version = "0.1.1"
 submodule = "extensions/make"
 version = "1.1.2"
 
+[makesense-theme]
+submodule = "extensions/makesense-theme"
+version = "0.0.1"
+
 [makinda-themes]
 submodule = "extensions/makinda-themes"
 version = "1.0.4"

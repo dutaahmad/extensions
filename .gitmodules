@@ -3174,6 +3174,10 @@
 	path = extensions/make
 	url = https://github.com/caius/zed-make.git
 
+[submodule "extensions/makesense-theme"]
+	path = extensions/makesense-theme
+	url = https://github.com/dutaahmad/makesense-zed-theme.git
+
 [submodule "extensions/makinda-themes"]
 	path = extensions/makinda-themes
 	url = https://github.com/makindajack/makinda-zed.git
